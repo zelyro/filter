@@ -20,10 +20,22 @@
     "README.md",
     "LICENSE"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zelyro/filter.git"
+  },
+  "homepage": "https://github.com/zelyro/filter",
+  "bugs": {
+    "url": "https://github.com/zelyro/filter/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
     "test": "npm run build && node --test",
-    "check": "npm test"
+    "check": "npm run validate && npm test"
   },
   "keywords": [
     "filter",
